@@ -18,8 +18,8 @@ public class ClientVersionTracker {
 
 
     /**
-     * Maps all protocols version (starting with 1.7) to their corresponding human-readable update id.
-     * @param version Protocol version (e.g. 47 means "1.8.9"
+     * Maps all protocol versions (starting with 1.7) to their corresponding human-readable update id.
+     * @param version Protocol version (e.g., 47 means "1.8.9"
      * @return The Update id, e.g. "1.21.3" or "1.8.9"
      */
     public static String getFriendlyName(int version) {
@@ -72,6 +72,10 @@ public class ClientVersionTracker {
             case 771 -> "1.21.6";
             case 772 -> "1.21.8";
             case 773 -> "1.21.10";
+            case 774 -> "1.21.11";
+            case 775 -> "26.1.2";
+            case 776 -> "26.2";
+            case 777 -> "26.3";
             default -> "Unknown";
         };
 
