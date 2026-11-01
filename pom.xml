@@ -6,7 +6,7 @@
 
   <groupId>de.codeblocksmc.codelib</groupId>
   <artifactId>CodeLib</artifactId>
-  <version>3.6.5</version>
+  <version>3.7.0</version>
   <packaging>jar</packaging>
 
   <name>CodeLib</name>
@@ -18,9 +18,13 @@
 
     <distributionManagement>
         <repository>
-            <id>julianweinelt-releases</id>
-            <url>https://repo.julianweinelt.de/releases</url>
+            <id>weinelt-releases</id>
+            <url>https://repo.julianweinelt.de/repository/weinelt-releases/</url>
         </repository>
+        <snapshotRepository>
+            <id>weinelt-snapshots</id>
+            <url>https://repo.julianweinelt.de/repository/weinelt-snapshots/</url>
+        </snapshotRepository>
     </distributionManagement>
 
   <build>
@@ -102,6 +106,12 @@
           <version>1.18.42</version>
           <scope>provided</scope>
       </dependency>
+      <dependency>
+          <groupId>junit</groupId>
+          <artifactId>junit</artifactId>
+          <version>4.13.2</version>
+      </dependency>
+
       <!-- HeadDatabase-API
       <dependency>
           <groupId>com.arcaniax</groupId>
