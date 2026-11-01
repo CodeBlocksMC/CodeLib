@@ -13,7 +13,9 @@ import java.util.logging.Logger;
  *
  * @author JustCody
  * @version 1.0
+ * @deprecated This class is deprecated and should not be used in new projects. Use {@link DBClient} instead.
  */
+@Deprecated(since = "3.7.0")
 public abstract class MySQLTemplate extends DatabaseObject {
 
     // The connection object to the MySQL database

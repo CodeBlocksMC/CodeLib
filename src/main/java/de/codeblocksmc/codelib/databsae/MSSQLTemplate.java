@@ -5,8 +5,20 @@ import lombok.Getter;
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
+import java.util.List;
 import java.util.logging.Logger;
 
+/**
+ * Template class for creating MSSQL connections.
+ * This class provides methods for connecting to an MSSQL database and checking the connection status.
+ * It works in conjunction with {@link Logger} for logging any issues or errors during the connection process.
+ * This is commonly used in Bukkit and Paper plugins for logging database-related activities.
+ *
+ * @author Julian Weinelt
+ * @version 2.0
+ * @deprecated This class is deprecated and should not be used in new projects. Use {@link DBClient} instead.
+ */
+@Deprecated(since = "3.7.0")
 public class MSSQLTemplate extends DatabaseObject {
     @Getter
     public Connection conn;
