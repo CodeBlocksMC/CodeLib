@@ -26,7 +26,7 @@ public class TimeUtil {
                     dateTime = dateTime.plusMonths(value);
                     break;
                 case 'w':
-                    dateTime = dateTime.plusWeeks(value); // Wochen in Tage umrechnen
+                    dateTime = dateTime.plusWeeks(value);
                     break;
                 case 'd':
                     dateTime = dateTime.plusDays(value);
